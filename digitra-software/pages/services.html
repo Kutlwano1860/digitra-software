@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Services — Digitra Software</title>
+<meta name="description" content="Explore Digitra Software's full range of services including website development, custom software, SaaS platforms, AI integration, and more." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+<style>
+  .services-hero-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 64px; }
+  .service-full-card { background: white; border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 40px 36px; position: relative; overflow: hidden; transition: all 0.35s cubic-bezier(0.4,0,0.2,1); }
+  .service-full-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, #1a6fff 0%, #0047cc 100%); opacity: 0; transition: opacity 0.35s ease; z-index: 0; pointer-events: none; }
+  .service-full-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: transparent; }
+  .service-full-card:hover::before { opacity: 1; }
+  .service-full-card:hover .sfc-inner * { color: white !important; }
+  .service-full-card:hover .sfc-icon { background: rgba(255,255,255,0.15) !important; border-color: rgba(255,255,255,0.2) !important; }
+  .service-full-card:hover .sfc-feature { border-color: rgba(255,255,255,0.15) !important; }
+  .sfc-inner { position: relative; z-index: 2; }
+  .sfc-icon { width: 56px; height: 56px; background: var(--blue-glow); border: 1px solid rgba(26,111,255,0.2); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px; transition: all 0.35s; }
+  .sfc-icon svg { width: 24px; height: 24px; color: var(--blue); transition: color 0.35s; }
+  .sfc-title { font-family: var(--font-display); font-size: 20px; font-weight: 800; color: var(--text-dark); letter-spacing: -0.02em; margin-bottom: 12px; transition: color 0.35s; }
+  .sfc-desc { font-size: 14px; color: var(--text-muted); line-height: 1.7; margin-bottom: 24px; transition: color 0.35s; }
+  .sfc-features { display: flex; flex-direction: column; gap: 8px; }
+  .sfc-feature { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-body); padding-bottom: 8px; border-bottom: 1px solid var(--gray-1); transition: all 0.35s; }
+  .sfc-feature:last-child { border-bottom: none; padding-bottom: 0; }
+  .sfc-feature::before { content: '✓'; color: var(--blue); font-weight: 800; font-size: 12px; flex-shrink: 0; transition: color 0.35s; }
+  /* Process */
+  .process-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; }
+  .process-card { background: var(--off-white); border: 1px solid var(--gray-1); border-radius: var(--radius); padding: 32px 24px; text-align: center; transition: all 0.3s; }
+  .process-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--blue); }
+  .process-num { font-family: var(--font-display); font-size: 40px; font-weight: 800; color: var(--blue); opacity: 0.3; line-height: 1; margin-bottom: 12px; }
+  .process-title { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--text-dark); margin-bottom: 8px; }
+  .process-desc { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+  @media(max-width:1000px){ .services-hero-grid { grid-template-columns: repeat(2,1fr); } .process-grid { grid-template-columns: repeat(2,1fr); } }
+  @media(max-width:600px){ .services-hero-grid { grid-template-columns: 1fr; } .process-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="page-hero-tag reveal"><span class="tag">Our Services</span></div>
+      <h1 class="reveal reveal-delay-1">Everything You Need to <em>Build & Scale</em></h1>
+      <p class="reveal reveal-delay-2">From a simple business website to a full enterprise platform — we deliver end-to-end software solutions built with HTML, CSS, C#, and .NET.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES GRID -->
+<section style="padding: var(--section-pad) 0; background: var(--off-white);">
+  <div class="container">
+    <div class="services-hero-grid">
+
+      <div class="service-full-card reveal reveal-delay-1">
+        <div class="sfc-inner">
+          <div class="sfc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+          <div class="sfc-title">Website Development</div>
+          <div class="sfc-desc">High-performance business websites built from scratch using clean HTML, CSS, and JavaScript — fast, mobile-ready, and conversion-focused.</div>
+          <div class="sfc-features">
+            <div class="sfc-feature">Fully responsive & mobile-first</div>
+            <div class="sfc-feature">SEO-optimised structure</div>
+            <div class="sfc-feature">Custom UI — no templates</div>
+            <div class="sfc-feature">Contact forms & CTAs</div>
+            <div class="sfc-feature">Fast load performance</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-full-card reveal reveal-delay-2">
+        <div class="sfc-inner">
+          <div class="sfc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M10 13l-2 2 2 2M14 13l2 2-2 2"/></svg></div>
+          <div class="sfc-title">Custom Software Development</div>
+          <div class="sfc-desc">Tailor-made business software built with C# and ASP.NET — designed around your exact workflows and business requirements.</div>
+          <div class="sfc-features">
+            <div class="sfc-feature">C# / ASP.NET backend</div>
+            <div class="sfc-feature">SQL Server / MySQL database</div>
+            <div class="sfc-feature">User authentication & roles</div>
+            <div class="sfc-feature">Admin dashboards</div>
+            <div class="sfc-feature">REST API development</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-full-card reveal reveal-delay-3">
+        <div class="sfc-inner">
+          <div class="sfc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <div class="sfc-title">SaaS Platform Development</div>
+          <div class="sfc-desc">Subscription software platforms with multi-user support, billing, and the infrastructure to grow your user base sustainably.</div>
+          <div class="sfc-features">
+            <div class="sfc-feature">Multi-tenant architecture</div>
+            <div class="sfc-feature">Subscription & billing setup</div>
+            <div class="sfc-feature">User onboarding flows</div>
+            <div class="sfc-feature">Analytics & reporting</div>
+            <div class="sfc-feature">Scalable database design</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-full-card reveal reveal-delay-1">
+        <div class="sfc-inner">
+          <div class="sfc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="sfc-title">Business Automation</div>
+          <div class="sfc-desc">Automate repetitive tasks, reduce human error, and free your team to focus on what matters — built using .NET and C# automation tools.</div>
+          <div class="sfc-features">
+            <div class="sfc-feature">Workflow automation</div>
+            <div class="sfc-feature">Automated email systems</div>
+            <div class="sfc-feature">Report generation</div>
+            <div class="sfc-feature">Data processing pipelines</div>
+            <div class="sfc-feature">Scheduled task systems</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-full-card reveal reveal-delay-2">
+        <div class="sfc-inner">
+          <div class="sfc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div>
+          <div class="sfc-title">AI Integration</div>
+          <div class="sfc-desc">Connect AI capabilities into your existing software — smart search, automated responses, content generation, and intelligent data processing.</div>
+          <div class="sfc-features">
+            <div class="sfc-feature">AI API integration (OpenAI etc.)</div>
+            <div class="sfc-feature">Chatbot development</div>
+            <div class="sfc-feature">Smart search systems</div>
+            <div class="sfc-feature">Content automation</div>
+            <div class="sfc-feature">Data analysis features</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-full-card reveal reveal-delay-3">
+        <div class="sfc-inner">
+          <div class="sfc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div>
+          <div class="sfc-title">E-Commerce Development</div>
+          <div class="sfc-desc">Online stores built to convert visitors into buyers — product catalogues, shopping carts, payment integration, and order management.</div>
+          <div class="sfc-features">
+            <div class="sfc-feature">Product catalogue & filtering</div>
+            <div class="sfc-feature">Shopping cart & checkout</div>
+            <div class="sfc-feature">Payment gateway integration</div>
+            <div class="sfc-feature">Order & inventory management</div>
+            <div class="sfc-feature">Mobile-optimised shopping</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section style="padding: var(--section-pad) 0; background: white;">
+  <div class="container">
+    <div class="section-header">
+      <div class="reveal"><span class="tag">How We Work</span></div>
+      <h2 class="section-h2 reveal reveal-delay-1">Our <em>Development Process</em></h2>
+      <p class="section-sub reveal reveal-delay-2">Seven clear stages from first conversation to long-term support.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card reveal reveal-delay-1"><div class="process-num">01</div><div class="process-title">Discovery</div><div class="process-desc">We understand your requirements, goals, constraints, and budget in detail before writing a single line of code.</div></div>
+      <div class="process-card reveal reveal-delay-2"><div class="process-num">02</div><div class="process-title">Planning</div><div class="process-desc">Architecture design, tech stack selection, timeline, and milestone planning with full client sign-off.</div></div>
+      <div class="process-card reveal reveal-delay-3"><div class="process-num">03</div><div class="process-title">Design</div><div class="process-desc">UI/UX design, wireframing, and prototype review before any development begins.</div></div>
+      <div class="process-card reveal reveal-delay-4"><div class="process-num">04</div><div class="process-title">Development</div><div class="process-desc">Clean, documented, scalable code using HTML, CSS, C#, and .NET with regular progress updates.</div></div>
+      <div class="process-card reveal reveal-delay-1"><div class="process-num">05</div><div class="process-title">Testing</div><div class="process-desc">Thorough QA — functionality, performance, browser compatibility, and mobile responsiveness testing.</div></div>
+      <div class="process-card reveal reveal-delay-2"><div class="process-num">06</div><div class="process-title">Launch</div><div class="process-desc">Deployment, go-live monitoring, and a handover walkthrough so you know exactly how everything works.</div></div>
+      <div class="process-card reveal reveal-delay-3"><div class="process-num">07</div><div class="process-title">Support</div><div class="process-desc">Ongoing maintenance, updates, and feature additions. We're a long-term partner, not a one-off vendor.</div></div>
+      <div class="process-card reveal reveal-delay-4" style="background:var(--blue);border-color:var(--blue);">
+        <div class="process-num" style="color:rgba(255,255,255,0.4);">?</div>
+        <div class="process-title" style="color:white;">Ready to Start?</div>
+        <div class="process-desc" style="color:rgba(255,255,255,0.7);margin-bottom:16px;">Let's talk about your project — no obligation, just an honest conversation.</div>
+        <a href="contact.html" class="btn btn-secondary" style="font-size:13px;padding:10px 18px;">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="container">
+    <div class="cta-band-content">
+      <h2 class="reveal">Not Sure Which Service <em>You Need?</em></h2>
+      <p class="reveal reveal-delay-1">Book a free 30-minute consultation and we'll figure it out together — no sales pitch, just honest advice.</p>
+      <div class="cta-band-btns reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-primary" style="font-size:16px;padding:16px 36px;">Book Free Consultation <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="portfolio.html" class="btn btn-secondary" style="font-size:16px;padding:16px 36px;">View Our Work</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

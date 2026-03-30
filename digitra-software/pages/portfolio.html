@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Work — Digitra Software</title>
+<meta name="description" content="See the projects Digitra Software has delivered — e-commerce stores, logistics websites, business systems, and more." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+<style>
+  /* Filter tabs */
+  .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 48px; }
+  .filter-tab { font-size: 13px; font-weight: 600; padding: 8px 20px; border-radius: 100px; border: 1.5px solid var(--gray-1); background: white; color: var(--gray-4); cursor: pointer; transition: all 0.25s; }
+  .filter-tab:hover, .filter-tab.active { background: var(--blue); border-color: var(--blue); color: white; }
+  /* Portfolio grid */
+  .portfolio-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 28px; }
+  .port-card { background: white; border: 1px solid var(--border-light); border-radius: var(--radius-lg); overflow: hidden; transition: all 0.3s; }
+  .port-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: rgba(26,111,255,0.2); }
+  .port-thumb { height: 200px; display: flex; align-items: center; justify-content: center; position: relative; }
+  .port-thumb-icon { width: 60px; height: 60px; border-radius: 16px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center; }
+  .port-thumb-icon svg { width: 28px; height: 28px; color: rgba(255,255,255,0.85); }
+  .port-body { padding: 28px; }
+  .port-cat { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blue); margin-bottom: 8px; }
+  .port-title { font-family: var(--font-display); font-size: 19px; font-weight: 800; color: var(--text-dark); letter-spacing: -0.02em; margin-bottom: 10px; }
+  .port-desc { font-size: 13px; color: var(--text-muted); line-height: 1.65; margin-bottom: 20px; }
+  .port-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+  .ptag { font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 6px; background: var(--blue-glow); color: var(--blue); border: 1px solid rgba(26,111,255,0.15); }
+  .port-impact { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; color: #10b981; background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.15); padding: 8px 12px; border-radius: 8px; }
+  /* Case study */
+  .case-card { background: var(--navy); border-radius: var(--radius-lg); overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; }
+  .case-left { padding: 56px; position: relative; overflow: hidden; }
+  .case-left::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg,rgba(26,111,255,0.15) 0%,transparent 60%); }
+  .case-left::after { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(26,111,255,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(26,111,255,0.06) 1px,transparent 1px); background-size: 40px 40px; }
+  .case-content { position: relative; z-index: 1; }
+  .case-tag-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #00d4ff; background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.2); padding: 6px 12px; border-radius: 100px; margin-bottom: 24px; }
+  .case-title { font-family: var(--font-display); font-size: 30px; font-weight: 800; color: white; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 16px; }
+  .case-body { font-size: 15px; color: rgba(255,255,255,0.65); line-height: 1.7; margin-bottom: 24px; }
+  .case-tech-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .case-tech-item { font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 8px; background: rgba(26,111,255,0.15); color: #5b9dff; border: 1px solid rgba(26,111,255,0.25); }
+  .case-right { padding: 56px; background: rgba(255,255,255,0.02); display: flex; flex-direction: column; gap: 0; }
+  .case-results-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 24px; }
+  .case-result { display: flex; align-items: flex-start; gap: 20px; padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  .case-result:last-child { border-bottom: none; }
+  .case-result-num { font-family: var(--font-display); font-size: 32px; font-weight: 800; color: #5b9dff; line-height: 1; flex-shrink: 0; min-width: 90px; }
+  .case-result-text { flex: 1; min-width: 0; }
+  .case-result-text strong { display: block; font-size: 14px; font-weight: 700; color: white; margin-bottom: 4px; }
+  .case-result-text p { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.5; }
+  @media(max-width:1000px){ .portfolio-grid{grid-template-columns:repeat(2,1fr);} .case-card{grid-template-columns:1fr;} }
+  @media(max-width:600px){ .portfolio-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="page-hero-tag reveal"><span class="tag">Our Work</span></div>
+      <h1 class="reveal reveal-delay-1">Projects That <em>Drive Results</em></h1>
+      <p class="reveal reveal-delay-2">Real businesses, real solutions. Here's a selection of what we've built for our clients.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REAL CLIENT PROJECTS -->
+<section style="padding: var(--section-pad) 0; background: var(--off-white);">
+  <div class="container">
+    <div class="section-header">
+      <div class="reveal"><span class="tag">Client Work</span></div>
+      <h2 class="section-h2 reveal reveal-delay-1">Work We've <em>Delivered</em></h2>
+    </div>
+    <div class="filter-tabs reveal">
+      <div class="filter-tab active">All Projects</div>
+      <div class="filter-tab">E-Commerce</div>
+      <div class="filter-tab">Business Websites</div>
+      <div class="filter-tab">Logistics</div>
+    </div>
+    <div class="portfolio-grid">
+
+      <!-- Fake Influencer Clothing -->
+      <div class="port-card reveal reveal-delay-1">
+        <div class="port-thumb" style="background:linear-gradient(135deg,#1a0030 0%,#4a0060 100%);">
+          <div class="port-thumb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.57a1 1 0 00.99.86H6v10c0 1.1.9 2 2 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.86l.58-3.57a2 2 0 00-1.34-2.23z"/></svg></div>
+        </div>
+        <div class="port-body">
+          <div class="port-cat">E-Commerce · Fashion</div>
+          <div class="port-title">Fake Influencer Clothing</div>
+          <div class="port-desc">Full e-commerce store for a South African streetwear brand targeting the influencer fashion market. Built with a bold design language to match their brand identity.</div>
+          <div class="port-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span class="ptag">C#</span><span class="ptag">SQL Server</span></div>
+          <div class="port-impact"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg> Online store live & processing orders</div>
+        </div>
+      </div>
+
+      <!-- Asibe Siya Clothing -->
+      <div class="port-card reveal reveal-delay-2">
+        <div class="port-thumb" style="background:linear-gradient(135deg,#1a1000 0%,#4a2e00 100%);">
+          <div class="port-thumb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.57a1 1 0 00.99.86H6v10c0 1.1.9 2 2 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.86l.58-3.57a2 2 0 00-1.34-2.23z"/></svg></div>
+        </div>
+        <div class="port-body">
+          <div class="port-cat">E-Commerce · Fashion</div>
+          <div class="port-title">Asibe Siya Clothing</div>
+          <div class="port-desc">Online store for a South African clothing brand with a strong cultural identity. Nationwide delivery integration, product filtering, and a seamless checkout experience.</div>
+          <div class="port-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">C#</span><span class="ptag">ASP.NET</span><span class="ptag">MySQL</span></div>
+          <div class="port-impact"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg> Nationwide sales enabled via website</div>
+        </div>
+      </div>
+
+      <!-- Iron Trail Logistics -->
+      <div class="port-card reveal reveal-delay-3">
+        <div class="port-thumb" style="background:linear-gradient(135deg,#001428 0%,#003060 100%);">
+          <div class="port-thumb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        </div>
+        <div class="port-body">
+          <div class="port-cat">Business Website · Logistics</div>
+          <div class="port-title">Iron Trail Logistics</div>
+          <div class="port-desc">Professional business website for a freight and logistics company. Features service listings, quote request form, fleet information, and a contact management system.</div>
+          <div class="port-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span class="ptag">C#</span><span class="ptag">SQL Server</span></div>
+          <div class="port-impact"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg> Professional online presence established</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDY -->
+<section id="casestudy" style="padding: var(--section-pad) 0; background: white;">
+  <div class="container">
+    <div class="section-header">
+      <div class="reveal"><span class="tag">Case Study</span></div>
+      <h2 class="section-h2 reveal reveal-delay-1">Real Problems. <em>Real Results.</em></h2>
+    </div>
+    <div class="case-card reveal reveal-delay-2">
+      <div class="case-left">
+        <div class="case-content">
+          <span class="case-tag-pill">E-Commerce · Fashion</span>
+          <div class="case-title">Building an Online Store for Asibe Siya Clothing</div>
+          <div class="case-body">Asibe Siya Clothing had a strong brand and loyal local following but zero online presence — all sales were cash-in-hand or via social media DMs. They needed a proper e-commerce store to reach customers across South Africa.</div>
+          <div style="margin-bottom:24px;">
+            <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:12px;">Solution</div>
+            <p style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.7;">We built a complete e-commerce platform from the ground up — product catalogue, cart, checkout, payment integration, and an admin panel to manage orders and inventory.</p>
+          </div>
+          <div class="case-tech-list">
+            <span class="case-tech-item">HTML5</span>
+            <span class="case-tech-item">CSS3</span>
+            <span class="case-tech-item">JavaScript</span>
+            <span class="case-tech-item">C# / ASP.NET</span>
+            <span class="case-tech-item">MySQL</span>
+            <span class="case-tech-item">Payment Gateway</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-right">
+        <div class="case-results-label">Results Achieved</div>
+        <div class="case-result">
+          <div class="case-result-num">100%</div>
+          <div class="case-result-text"><strong>Online Presence</strong><p>Went from zero web presence to a fully functional e-commerce store.</p></div>
+        </div>
+        <div class="case-result">
+          <div class="case-result-num">24/7</div>
+          <div class="case-result-text"><strong>Sales Capability</strong><p>Store takes orders around the clock — no longer limited to in-person sales.</p></div>
+        </div>
+        <div class="case-result">
+          <div class="case-result-num">RSA</div>
+          <div class="case-result-text"><strong>Nationwide Reach</strong><p>Customers from across South Africa can now discover and order online.</p></div>
+        </div>
+        <div class="case-result">
+          <div class="case-result-num">1</div>
+          <div class="case-result-text"><strong>Admin Panel</strong><p>Owner manages all orders, products, and stock from one simple dashboard.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <div class="cta-band-content">
+      <h2 class="reveal">Want to Be Our <em>Next Success Story?</em></h2>
+      <p class="reveal reveal-delay-1">Tell us about your project and let's build something great together.</p>
+      <div class="cta-band-btns reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-primary" style="font-size:16px;padding:16px 36px;">Start Your Project <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="services.html" class="btn btn-secondary" style="font-size:16px;padding:16px 36px;">View Our Services</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

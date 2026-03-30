@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us — Digitra Software</title>
+<meta name="description" content="Get in touch with Digitra Software. Start your project, book a consultation, or just ask a question." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+<style>
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; align-items: start; }
+  .contact-h2 { font-size: clamp(28px,3.5vw,44px); font-weight: 800; letter-spacing: -0.03em; color: var(--text-dark); line-height: 1.1; margin-bottom: 16px; }
+  .contact-h2 em { font-style: normal; color: var(--blue); }
+  .contact-sub { font-size: 16px; color: var(--text-muted); line-height: 1.7; margin-bottom: 36px; }
+  .contact-details { display: flex; flex-direction: column; gap: 16px; margin-bottom: 36px; }
+  .contact-detail { display: flex; align-items: center; gap: 14px; font-size: 15px; color: var(--text-body); text-decoration: none; transition: color 0.2s; }
+  .contact-detail:hover { color: var(--blue); }
+  .cd-icon { width: 42px; height: 42px; background: var(--blue-glow); border: 1px solid rgba(26,111,255,0.2); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .cd-icon svg { width: 16px; height: 16px; color: var(--blue); }
+  .contact-form-card { background: var(--off-white); border: 1px solid var(--gray-1); border-radius: var(--radius-lg); padding: 44px; }
+  .form-section-title { font-family: var(--font-display); font-size: 20px; font-weight: 800; color: var(--text-dark); letter-spacing: -0.02em; margin-bottom: 6px; }
+  .form-section-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 28px; }
+  .faq-list { display: flex; flex-direction: column; gap: 0; }
+  .faq-item { border-bottom: 1px solid var(--gray-1); }
+  .faq-q { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; font-size: 15px; font-weight: 600; color: var(--text-dark); cursor: pointer; transition: color 0.2s; }
+  .faq-q:hover { color: var(--blue); }
+  .faq-q svg { width: 18px; height: 18px; flex-shrink: 0; transition: transform 0.3s; color: var(--gray-3); }
+  .faq-item.open .faq-q { color: var(--blue); }
+  .faq-item.open .faq-q svg { transform: rotate(45deg); color: var(--blue); }
+  .faq-a { font-size: 14px; color: var(--text-muted); line-height: 1.7; padding-bottom: 18px; display: none; }
+  .faq-item.open .faq-a { display: block; }
+  @media(max-width:900px){ .contact-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="page-hero-tag reveal"><span class="tag">Contact Us</span></div>
+      <h1 class="reveal reveal-delay-1">Let's Build <em>Your Vision</em></h1>
+      <p class="reveal reveal-delay-2">Tell us about your project and we'll respond within one business day with a clear, honest plan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section style="padding: var(--section-pad) 0; background: white;">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT -->
+      <div>
+        <div class="reveal"><span class="tag">Get in Touch</span></div>
+        <h2 class="contact-h2 reveal reveal-delay-1">We'd Love to <em>Hear From You</em></h2>
+        <p class="contact-sub reveal reveal-delay-2">Whether you have a clear project brief or just an idea — reach out. We read every message personally and respond with genuine, thoughtful feedback.</p>
+
+        <div class="contact-details reveal reveal-delay-3">
+          <a href="mailto:hello@digitrasoftware.co.za" class="contact-detail">
+            <div class="cd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            hello@digitrasoftware.co.za
+          </a>
+          <div class="contact-detail">
+            <div class="cd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            +27 (0) 00 000 0000
+          </div>
+          <div class="contact-detail">
+            <div class="cd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            South Africa · Remote-Friendly
+          </div>
+          <div class="contact-detail">
+            <div class="cd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            Response within 24 hours
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-4">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray-3);margin-bottom:14px;">Or book directly</p>
+          <a href="#" class="btn btn-dark">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Schedule via Calendly
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT — FORM -->
+      <div class="reveal reveal-delay-2">
+        <div class="contact-form-card">
+          <div class="form-section-title">Send Us a Message</div>
+          <div class="form-section-sub">We read every message personally.</div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">First Name *</label><input type="text" class="form-input" placeholder="John" /></div>
+            <div class="form-group"><label class="form-label">Last Name *</label><input type="text" class="form-input" placeholder="Smith" /></div>
+          </div>
+          <div class="form-group"><label class="form-label">Email Address *</label><input type="email" class="form-input" placeholder="john@company.com" /></div>
+          <div class="form-group"><label class="form-label">Company / Business Name</label><input type="text" class="form-input" placeholder="Your Business" /></div>
+          <div class="form-group"><label class="form-label">Phone Number</label><input type="tel" class="form-input" placeholder="+27 00 000 0000" /></div>
+          <div class="form-group">
+            <label class="form-label">Service Needed</label>
+            <select class="form-select">
+              <option value="">Select a service...</option>
+              <option>Website Development</option>
+              <option>Custom Software Development</option>
+              <option>E-Commerce Store</option>
+              <option>SaaS Platform</option>
+              <option>Business Automation</option>
+              <option>AI Integration</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Budget Range</label>
+            <select class="form-select">
+              <option value="">Select a range...</option>
+              <option>Under R5,000</option>
+              <option>R5,000 – R15,000</option>
+              <option>R15,000 – R50,000</option>
+              <option>R50,000 – R100,000</option>
+              <option>R100,000+</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-group"><label class="form-label">Tell Us About Your Project *</label><textarea class="form-textarea" placeholder="Describe what you need, your timeline, and any other relevant details..."></textarea></div>
+          <button type="button" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:4px;" onclick="handleFormSubmit(this)" aria-label="Send project inquiry">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding: var(--section-pad) 0; background: var(--off-white);">
+  <div class="container" style="max-width: 760px;">
+    <div class="section-header">
+      <div class="reveal"><span class="tag">FAQ</span></div>
+      <h2 class="section-h2 reveal reveal-delay-1">Common <em>Questions</em></h2>
+    </div>
+    <div class="faq-list reveal reveal-delay-2">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How much does a website cost?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Every project is different. A simple business website can start from R5,000–R15,000. E-commerce stores and custom software depend heavily on complexity. We give honest quotes after a free discovery call — no surprises.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How long does a project take?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">A standard business website takes 2–4 weeks. E-commerce platforms typically 4–8 weeks. Custom software varies from 6 weeks to several months depending on scope. We'll give you a clear timeline before we start.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer support after launch?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Absolutely. We offer ongoing maintenance, updates, and feature additions. We're not a deliver-and-disappear agency — we want to be your long-term technology partner.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What technologies do you use?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">We build with HTML, CSS, JavaScript for the frontend — and C#, ASP.NET, SQL Server / MySQL for the backend. We use Visual Studio and Git for development. We only list technologies we actually know and use.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you work with clients outside South Africa?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Yes — we work remotely with clients anywhere. All communication is done via email, video call, and project management tools. Distance is no barrier.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const allItems = document.querySelectorAll('.faq-item');
+    allItems.forEach(i => { if (i !== item) i.classList.remove('open'); });
+    item.classList.toggle('open');
+  }
+</script>
+</body>
+</html>

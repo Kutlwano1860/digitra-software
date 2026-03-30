@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Insights & Blog — Digitra Software</title>
+<meta name="description" content="Software development tips, tech guides, and digital transformation insights from the Digitra Software team." />
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+  .blog-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 28px; }
+  .blog-card { background: white; border: 1px solid var(--border-light); border-radius: var(--radius-lg); overflow: hidden; transition: all 0.3s; cursor: pointer; }
+  .blog-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: rgba(26,111,255,0.2); }
+  .blog-thumb { height: 200px; display: flex; align-items: flex-end; padding: 20px; position: relative; overflow: hidden; }
+  .blog-cat-pill { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.85); background: rgba(0,0,0,0.3); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); padding: 5px 12px; border-radius: 100px; }
+  .blog-body { padding: 24px; }
+  .blog-title { font-family: var(--font-display); font-size: 18px; font-weight: 800; color: var(--text-dark); line-height: 1.3; margin-bottom: 10px; letter-spacing: -0.02em; }
+  .blog-excerpt { font-size: 13px; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px; }
+  .blog-meta { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--text-muted); }
+  .blog-meta-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--gray-2); }
+  @media(max-width:900px){ .blog-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:560px){ .blog-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="page-hero-tag reveal"><span class="tag">Insights</span></div>
+      <h1 class="reveal reveal-delay-1">From Our <em>Engineering Team</em></h1>
+      <p class="reveal reveal-delay-2">Practical guides, tips, and honest takes on software development, digital business, and technology in South Africa.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding: var(--section-pad) 0; background: var(--off-white);">
+  <div class="container">
+    <div class="blog-grid">
+
+      <div class="blog-card reveal reveal-delay-1">
+        <div class="blog-thumb" style="background:linear-gradient(135deg,#050d1a,#0f1f3d);">
+          <span class="blog-cat-pill">Getting Started</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-title">Why Every Small Business in SA Needs a Website in 2025</div>
+          <div class="blog-excerpt">Your social media page is not a website. Here's why having your own domain and site matters more than ever for South African businesses.</div>
+          <div class="blog-meta"><span>Digitra Team</span><span class="blog-meta-dot"></span><span>5 min read</span></div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-2">
+        <div class="blog-thumb" style="background:linear-gradient(135deg,#0d1a00,#1a3a00);">
+          <span class="blog-cat-pill">E-Commerce</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-title">How to Turn Your Instagram Clothing Brand into a Proper Online Store</div>
+          <div class="blog-excerpt">Selling via DMs is holding your fashion brand back. Here's how moving to a real e-commerce platform changes everything.</div>
+          <div class="blog-meta"><span>Digitra Team</span><span class="blog-meta-dot"></span><span>6 min read</span></div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-3">
+        <div class="blog-thumb" style="background:linear-gradient(135deg,#1a0010,#3a0025);">
+          <span class="blog-cat-pill">Software Development</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-title">C# vs JavaScript for Your Business Backend — Which Should You Choose?</div>
+          <div class="blog-excerpt">A plain-English breakdown of two popular backend options and when each one makes sense for small to mid-size businesses.</div>
+          <div class="blog-meta"><span>Digitra Team</span><span class="blog-meta-dot"></span><span>7 min read</span></div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-1">
+        <div class="blog-thumb" style="background:linear-gradient(135deg,#001428,#002a50);">
+          <span class="blog-cat-pill">Digital Strategy</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-title">5 Signs Your Business Website Is Costing You Clients</div>
+          <div class="blog-excerpt">Slow load times, broken mobile layouts, outdated design — here are the most common website problems we see and how to fix them.</div>
+          <div class="blog-meta"><span>Digitra Team</span><span class="blog-meta-dot"></span><span>4 min read</span></div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-2">
+        <div class="blog-thumb" style="background:linear-gradient(135deg,#0a0020,#200040);">
+          <span class="blog-cat-pill">Automation</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-title">Simple Business Automation Wins That Don't Require a Big Budget</div>
+          <div class="blog-excerpt">You don't need enterprise software to automate. Here are realistic automation wins for small SA businesses using existing tools.</div>
+          <div class="blog-meta"><span>Digitra Team</span><span class="blog-meta-dot"></span><span>5 min read</span></div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-3">
+        <div class="blog-thumb" style="background:linear-gradient(135deg,#001a10,#003020);">
+          <span class="blog-cat-pill">Advice</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-title">What to Ask a Developer Before Hiring Them for Your Project</div>
+          <div class="blog-excerpt">Most clients don't know what questions to ask. Here's a straightforward checklist to protect yourself when hiring a developer.</div>
+          <div class="blog-meta"><span>Digitra Team</span><span class="blog-meta-dot"></span><span>5 min read</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <div class="cta-band-content">
+      <h2 class="reveal">Have a Project in <em>Mind?</em></h2>
+      <p class="reveal reveal-delay-1">Stop reading and let's start building. Get in touch for a free consultation.</p>
+      <div class="cta-band-btns reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-primary" style="font-size:16px;padding:16px 36px;">Start Your Project <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

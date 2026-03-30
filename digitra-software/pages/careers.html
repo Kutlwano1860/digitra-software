@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Careers — Digitra Software</title>
+<meta name="description" content="Join the Digitra Software team. We're always looking for talented developers and designers who want to build great software." />
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+  .perks-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-bottom: 80px; }
+  .perk-card { background: white; border: 1px solid var(--gray-1); border-radius: var(--radius-lg); padding: 32px 28px; transition: all 0.3s; }
+  .perk-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: rgba(26,111,255,0.2); }
+  .perk-icon { width: 48px; height: 48px; background: var(--blue-glow); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  .perk-icon svg { width: 22px; height: 22px; color: var(--blue); }
+  .perk-title { font-family: var(--font-display); font-size: 16px; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+  .perk-desc { font-size: 13px; color: var(--text-muted); line-height: 1.65; }
+  .jobs-list { display: flex; flex-direction: column; gap: 16px; }
+  .job-card { background: white; border: 1px solid var(--gray-1); border-radius: var(--radius); padding: 28px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; transition: all 0.3s; }
+  .job-card:hover { border-color: var(--blue); transform: translateX(4px); box-shadow: var(--shadow); }
+  .job-title { font-family: var(--font-display); font-size: 18px; font-weight: 800; color: var(--text-dark); margin-bottom: 6px; }
+  .job-meta { display: flex; flex-wrap: wrap; gap: 8px; }
+  .job-badge { font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
+  .badge-remote { background: rgba(16,185,129,0.1); color: #10b981; }
+  .badge-type { background: var(--blue-glow); color: var(--blue); }
+  .badge-level { background: rgba(245,158,11,0.1); color: #f59e0b; }
+  .apply-form { background: var(--off-white); border: 1px solid var(--gray-1); border-radius: var(--radius-lg); padding: 44px; max-width: 680px; margin: 0 auto; }
+  @media(max-width:900px){ .perks-grid{grid-template-columns:1fr 1fr;} .job-card{flex-direction:column;align-items:flex-start;} }
+  @media(max-width:560px){ .perks-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="page-hero-tag reveal"><span class="tag">Careers</span></div>
+      <h1 class="reveal reveal-delay-1">Join the <em>Digitra Team</em></h1>
+      <p class="reveal reveal-delay-2">We're building something real. If you love writing clean code and want to grow alongside a young, ambitious software studio — let's talk.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PERKS -->
+<section style="padding: var(--section-pad) 0; background: var(--off-white);">
+  <div class="container">
+    <div class="section-header">
+      <div class="reveal"><span class="tag">Why Digitra</span></div>
+      <h2 class="section-h2 reveal reveal-delay-1">Why Work <em>With Us</em></h2>
+    </div>
+    <div class="perks-grid">
+      <div class="perk-card reveal reveal-delay-1">
+        <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <div class="perk-title">Real Projects, Real Impact</div>
+        <div class="perk-desc">You'll work on real client projects from day one — not just internal tools or tutorials. Your code will go live and be used by real businesses.</div>
+      </div>
+      <div class="perk-card reveal reveal-delay-2">
+        <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/></svg></div>
+        <div class="perk-title">Learn & Grow Fast</div>
+        <div class="perk-desc">Being part of a small team means you learn everything — from client communication to deployment. Fast growth for developers who want to improve.</div>
+      </div>
+      <div class="perk-card reveal reveal-delay-3">
+        <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div class="perk-title">Remote-Friendly</div>
+        <div class="perk-desc">We work remotely. As long as you deliver great work and communicate clearly, you can work from wherever you're most productive.</div>
+      </div>
+      <div class="perk-card reveal reveal-delay-4">
+        <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div class="perk-title">Flexible Hours</div>
+        <div class="perk-desc">We care about output, not clock-watching. Work at the times when you do your best work — just meet your deadlines.</div>
+      </div>
+      <div class="perk-card reveal reveal-delay-5">
+        <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <div class="perk-title">Small, Honest Team</div>
+        <div class="perk-desc">No corporate nonsense. We're direct, honest, and genuinely invested in each other's success. What you see is what you get.</div>
+      </div>
+      <div class="perk-card reveal reveal-delay-6">
+        <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <div class="perk-title">Growing Company</div>
+        <div class="perk-desc">Get in early. As Digitra grows, early team members grow with it — both in skill and in responsibility.</div>
+      </div>
+    </div>
+
+    <!-- OPEN ROLES -->
+    <div class="section-header" style="margin-bottom:32px;">
+      <div class="reveal"><span class="tag">Open Positions</span></div>
+      <h2 class="section-h2 reveal reveal-delay-1">Current <em>Openings</em></h2>
+      <p class="section-sub reveal reveal-delay-2">We're a small team — these aren't always full-time roles. Contract, part-time, and collaboration arrangements are all welcome.</p>
+    </div>
+    <div class="jobs-list">
+      <div class="job-card reveal reveal-delay-1">
+        <div><div class="job-title">Junior / Mid .NET Developer</div><div class="job-meta"><span class="job-badge badge-type">C# / ASP.NET</span><span class="job-badge badge-remote">Remote</span><span class="job-badge badge-level">Junior–Mid</span></div></div>
+        <a href="#apply" class="btn btn-outline" style="flex-shrink:0;">Apply Now</a>
+      </div>
+      <div class="job-card reveal reveal-delay-2">
+        <div><div class="job-title">Frontend Web Developer</div><div class="job-meta"><span class="job-badge badge-type">HTML / CSS / JS</span><span class="job-badge badge-remote">Remote</span><span class="job-badge badge-level">Junior–Mid</span></div></div>
+        <a href="#apply" class="btn btn-outline" style="flex-shrink:0;">Apply Now</a>
+      </div>
+      <div class="job-card reveal reveal-delay-3">
+        <div><div class="job-title">UI / UX Designer</div><div class="job-meta"><span class="job-badge badge-type">Figma / Design</span><span class="job-badge badge-remote">Remote</span><span class="job-badge badge-level">Any Level</span></div></div>
+        <a href="#apply" class="btn btn-outline" style="flex-shrink:0;">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY FORM -->
+<section id="apply" style="padding: var(--section-pad) 0; background: white;">
+  <div class="container">
+    <div class="section-header">
+      <div class="reveal"><span class="tag">Apply</span></div>
+      <h2 class="section-h2 reveal reveal-delay-1">Join Our <em>Team</em></h2>
+    </div>
+    <div class="apply-form reveal reveal-delay-2">
+      <div class="form-row">
+        <div class="form-group"><label class="form-label">First Name *</label><input type="text" class="form-input" placeholder="Your first name" /></div>
+        <div class="form-group"><label class="form-label">Last Name *</label><input type="text" class="form-input" placeholder="Your last name" /></div>
+      </div>
+      <div class="form-group"><label class="form-label">Email Address *</label><input type="email" class="form-input" placeholder="you@email.com" /></div>
+      <div class="form-group"><label class="form-label">Role You're Applying For</label><select class="form-select"><option value="">Select a role...</option><option>Junior / Mid .NET Developer</option><option>Frontend Web Developer</option><option>UI / UX Designer</option><option>Other</option></select></div>
+      <div class="form-group"><label class="form-label">GitHub / Portfolio Link</label><input type="url" class="form-input" placeholder="https://github.com/yourusername" /></div>
+      <div class="form-group"><label class="form-label">Tell Us About Yourself *</label><textarea class="form-textarea" placeholder="Your experience, skills, what you're looking for, and why you'd like to join Digitra..."></textarea></div>
+      <button type="button" class="btn btn-primary" style="width:100%;justify-content:center;" onclick="handleFormSubmit(this)">Submit Application <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
